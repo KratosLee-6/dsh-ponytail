@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "name": "dsh-ponytail-kratos",
+  "version": "5.4.0",
+  "entryHash": "5c3699fba1b5c1361d61ea486a1a85f1b5b5647efa2cf3dcdb3abefb66c4a1b0",
+  "checkedAt": "2026-12-19T12:21:24.707Z",
+  "status": "passed",
+  "denials": [],
+  "warnings": [
+    "shell",
+    "filesystem",
+    "not-adapted"
+  ],
+  "scope": "exact npm tarball; npm advisories for this package only, not resolved dependencies",
+  "publishTimestamp": 1797682662,
+  "integrity": "sha512-LRFv1fdQUgKWZVhxOeTnUry/jnjX686Vgn9fR4sfDX89aeZzF5wwI6mxcmQVogDQBriCQjGCjdiWLGg2Shrp0g==",
+  "unpackedSize": 218910,
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "risk": {
+    "level": "medium",
+    "flags": [
+      "shell",
+      "filesystem",
+      "not-adapted"
+    ]
+  },
+  "evidence": {
+    "shell": [
+      "hooks/ponytail-config.js"
+    ],
+    "filesystem": [
+      "hooks/ponytail-config.js"
+    ],
+    "not-adapted": [
+      "package.json"
+    ]
+  },
+  "dshGo": {
+    "adapted": false,
+    "features": []
+  },
+  "platforms": {
+    "ohos": {
+      "schema": 1,
+      "scanner": "dsh-go-ohos-static/1",
+      "name": "dsh-ponytail-kratos",
+      "version": "5.4.0",
+      "status": "partial",
+      "label": "部分可用",
+      "ownStatus": "partial",
+      "scope": "static-package-only",
+      "deviceValidated": false,
+      "target": {
+        "platform": "openharmony",
+        "arch": "arm64",
+        "node": "24.22.1",
+        "jit": false,
+        "wasm": false,
+        "externalProcesses": false
+      },
+      "provisioning": "prebundled-only; in-app package installation is unavailable",
+      "meaning": "可用表示所扫描范围未发现本扫描器覆盖的阻断；不是运行证明。部分可用表示功能限制或证据不足，不保证存在可运行子集。",
+      "reasons": [
+        {
+          "code": "child-process",
+          "message": "源码引用 child_process 或进程执行依赖；鸿蒙本机不能执行外部程序。",
+          "evidence": [
+            {
+              "path": "hooks/ponytail-config.js",
+              "line": 198,
+              "sha256": "c4b3507e5b6b4a3e019f8533bd93710ea0c44bf4ffb116d3bb8718821e1b8a0f",
+              "detail": "source reference (not execution proof)"
+            }
+          ]
+        }
+      ],
+      "dependencies": {
+        "coverage": "not-traversed",
+        "required": [],
+        "optional": []
+      },
+      "source": {
+        "files": 19,
+        "bytes": 218910,
+        "sha256": "05a23dee36090ba25e82a19cc21a964de8a491d404c7072128ebdbc12d622f6e"
+      }
+    }
+  },
+  "advisories": []
+}

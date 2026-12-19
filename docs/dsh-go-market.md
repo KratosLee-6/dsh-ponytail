@@ -8,10 +8,11 @@ DSH Go 官方市场（`ccch1mneyyy/dsh-go-market`）只收录 **npm 上已发布
 | --- | --- |
 | GitHub 公开仓库 `KratosLee-6/dsh-ponytail` | 已创建并同步 |
 | 本地 `npm pack` + DSH Go 离线扫描 | 通过（无拒绝项；风险标记 medium：`shell`、`filesystem`、`not-adapted`） |
-| npm 发布 | **待完成**：本机 `npm whoami` 返回 `ENEEDAUTH`，需要先登录 npm |
-| 官方市场 PR | 待 npm 发布后提交 |
+| npm 发布 | 已发布：`dsh-ponytail-kratos@5.4.0`（https://www.npmjs.com/package/dsh-ponytail-kratos） |
+| DSH Go 线上预检 `check.mjs` | 通过（无拒绝项；风险标记 medium：`shell`、`filesystem`、`not-adapted`） |
+| 官方市场 PR | 已提交：https://github.com/ccch1mneyyy/dsh-go-market/pull/631 |
 
-本地扫描报告见 [`dsh-go-market-local-scan.json`](dsh-go-market-local-scan.json)；市场条目见 [`dsh-go-market-entry.json`](dsh-go-market-entry.json)。
+本地扫描报告见 [`dsh-go-market-local-scan.json`](dsh-go-market-local-scan.json)，线上扫描报告见 [`dsh-go-market-online-scan.json`](dsh-go-market-online-scan.json)；市场条目见 [`dsh-go-market-entry.json`](dsh-go-market-entry.json)。
 
 ## 发布后入库步骤
 
