@@ -1,0 +1,6 @@
+# DeepSeek Harness bundle layer for ponytail.
+# Inserts one profile-level Host plugin. The plugin reads the bundled skills and
+# reuses upstream hooks; no DSH packages are required as dependencies.
+- insert:
+    - id: ponytail
+      name: '@dietrichgebert/ponytail/dsh'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ponytail",
+    "description": "Lazy senior dev mode for DeepSeek Harness (DSH): injects the smallest-change instructions into the system prompt, adds the /ponytail level command (off/lite/full/ultra), and registers the bundled ponytail skills such as /ponytail-review and /ponytail-audit."
+  }
+}

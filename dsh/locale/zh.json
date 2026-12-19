@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ponytail 懒人高级开发模式",
+    "description": "面向 DeepSeek Harness (DSH) 的 Ponytail 适配：把「最小完整改动」指令注入系统提示词，提供 /ponytail 等级命令（off/lite/full/ultra），并注册内置技能（/ponytail-review、/ponytail-audit 等），让 Agent 少写代码、少加抽象。"
+  }
+}

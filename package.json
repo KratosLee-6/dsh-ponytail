@@ -2,7 +2,7 @@
   "name": "@dietrichgebert/ponytail",
   "version": "5.4.0",
   "description": "Lazy senior dev mode for AI agents. The best code is the code you never wrote.",
-  "keywords": ["opencode-plugin", "opencode", "ponytail", "pi-package", "pi", "skills", "qoder"],
+  "keywords": ["opencode-plugin", "opencode", "ponytail", "pi-package", "pi", "skills", "qoder", "dsh", "dsh-plugin", "deepseek-harness"],
   "license": "MIT",
   "author": {
     "name": "Dietrich Gebert",
@@ -19,12 +19,19 @@
   "main": "./.opencode/plugins/ponytail.mjs",
   "exports": {
     ".": "./.opencode/plugins/ponytail.mjs",
-    "./plugin": "./.opencode/plugins/ponytail.mjs"
+    "./plugin": "./.opencode/plugins/ponytail.mjs",
+    "./dsh": "./dsh/index.mjs",
+    "./dsh/cordis.patch.yml": "./dsh/cordis.patch.yml",
+    "./dsh/locale/*.json": "./dsh/locale/*.json",
+    "./dsh/icon": "./assets/logo-dark.png",
+    "./package.json": "./package.json"
   },
   "files": [
     "AGENTS.md",
     "hooks/",
     "skills/",
+    "dsh/",
+    "assets/logo-dark.png",
     ".opencode/",
     ".qoder/",
     ".qoder-plugin/",
@@ -41,8 +48,15 @@
     "extensions": ["./pi-extension/index.js"],
     "skills": ["./skills"]
   },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./dsh/cordis.patch.yml"
+    }
+  },
   "publishConfig": {
     "access": "public"
   }
 }
-
