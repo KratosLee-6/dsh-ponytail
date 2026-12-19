@@ -72,7 +72,7 @@ function resolveConfig(config) {
  * @returns frontmatter fields and the Markdown body.
  */
 function parseFrontmatter(source) {
-  const match = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/.exec(source)
+  const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/)
   if (match === null) return { fields: {}, body: source.trim() }
   const fields = {}
   let foldedKey = null
@@ -84,13 +84,13 @@ function parseFrontmatter(source) {
       }
       foldedKey = null
     }
-    const folded = /^([\w-]+):\s*>\s*$/.exec(line)
+    const folded = line.match(/^([\w-]+):\s*>\s*$/)
     if (folded !== null) {
       fields[folded[1]] = ''
       foldedKey = folded[1]
       continue
     }
-    const simple = /^([\w-]+):\s*(.*)$/.exec(line)
+    const simple = line.match(/^([\w-]+):\s*(.*)$/)
     if (simple !== null) {
       let value = simple[2].trim()
       if (value.length >= 2 && value.startsWith('"') && value.endsWith('"')) value = value.slice(1, -1)

@@ -1,0 +1,17 @@
+{
+  "name": "dsh-ponytail-kratos",
+  "version": "5.4.0",
+  "title": {
+    "zh": "Ponytail 懒人高级开发",
+    "en": "Ponytail lazy senior dev"
+  },
+  "summary": {
+    "zh": "把「最小完整改动」规则注入系统提示词，提供 /ponytail 等级命令与 ponytail-review、audit、debt、gain 等技能，让 Agent 少写代码、少加抽象。",
+    "en": "Injects minimal-change senior-dev rules into the system prompt, adds /ponytail level commands and bundled review, audit, debt, and gain skills."
+  },
+  "category": "productivity",
+  "tags": ["preset", "dev"],
+  "keywords": ["ponytail", "lazy senior dev", "minimal code", "YAGNI", "少写代码", "提示词", "技能"],
+  "screenshots": [],
+  "homepage": "https://github.com/KratosLee-6/dsh-ponytail"
+}

@@ -9,17 +9,15 @@ const path = require('path');
 
 const root = path.join(__dirname, '..');
 
-test('npm package ships the advertised cleanup script', () => {
+test('npm package ships the DSH bundle files', () => {
   const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
-  assert.ok(
-    pkg.files.includes('scripts/uninstall.js'),
-    'package.json "files" must include scripts/uninstall.js (README tells users to run it)',
-  );
-  // And the file it points at must exist.
-  assert.ok(
-    fs.existsSync(path.join(root, 'scripts', 'uninstall.js')),
-    'scripts/uninstall.js is listed in files but missing on disk',
-  );
+  for (const entry of ['dsh/', 'skills/', 'hooks/ponytail-config.js', 'hooks/ponytail-instructions.js', 'assets/logo-dark.png']) {
+    assert.ok(pkg.files.includes(entry), `package.json "files" must include ${entry}`);
+  }
+  assert.equal(pkg.dsh.bundle.patch, './dsh/cordis.patch.yml');
+  for (const file of ['dsh/cordis.patch.yml', 'dsh/index.mjs']) {
+    assert.ok(fs.existsSync(path.join(root, file)), `${file} is missing on disk`);
+  }
 });
 
 test('Claude keeps webhook task names off by default', () => {

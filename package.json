@@ -2,7 +2,7 @@
   "name": "dsh-ponytail-kratos",
   "version": "5.4.0",
   "description": "Ponytail lazy senior dev mode for DeepSeek Harness (DSH): minimal-change prompt rules, /ponytail levels, and the bundled review skills.",
-  "keywords": ["opencode-plugin", "opencode", "ponytail", "pi-package", "pi", "skills", "qoder", "dsh", "dsh-plugin", "dsh-bundle", "deepseek-harness"],
+  "keywords": ["ponytail", "skills", "dsh", "dsh-plugin", "dsh-bundle", "deepseek-harness"],
   "license": "MIT",
   "author": {
     "name": "Dietrich Gebert",
@@ -16,10 +16,9 @@
   "bugs": {
     "url": "https://github.com/KratosLee-6/dsh-ponytail/issues"
   },
-  "main": "./.opencode/plugins/ponytail.mjs",
+  "main": "./dsh/index.mjs",
   "exports": {
-    ".": "./.opencode/plugins/ponytail.mjs",
-    "./plugin": "./.opencode/plugins/ponytail.mjs",
+    ".": "./dsh/index.mjs",
     "./dsh": "./dsh/index.mjs",
     "./dsh/cordis.patch.yml": "./dsh/cordis.patch.yml",
     "./dsh/locale/*.json": "./dsh/locale/*.json",
@@ -27,26 +26,16 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "AGENTS.md",
-    "hooks/",
-    "skills/",
     "dsh/",
+    "hooks/ponytail-config.js",
+    "hooks/ponytail-instructions.js",
+    "skills/",
     "assets/logo-dark.png",
-    ".opencode/",
-    ".qoder/",
-    ".qoder-plugin/",
-    "pi-extension/",
-    "!pi-extension/test/",
-    "scripts/uninstall.js",
-    "scripts/cursor-hooks.js",
+    "README.upstream.md",
     "LICENSE"
   ],
   "scripts": {
     "test": "node --test tests/*.test.js && npm test --prefix pi-extension"
-  },
-  "pi": {
-    "extensions": ["./pi-extension/index.js"],
-    "skills": ["./skills"]
   },
   "engines": {
     "dsh": "^0.3.0-rc.4"

@@ -55,6 +55,8 @@ dsh plugin --profile web add ./ponytail
 
 安装后重启 DSH 服务即可生效。新开一个会话，系统提示词里会出现 `PONYTAIL MODE ACTIVE — level: full` 及对应规则，说明已加载。
 
+> npm 包名 `dsh-ponytail-kratos`；发布到 npm 后也可以直接 `dsh plugin --profile web add dsh-ponytail-kratos`。DSH Go 市场上架准备与本地扫描报告见 [`docs/dsh-go-market.md`](docs/dsh-go-market.md)。
+
 ## 使用
 
 - 默认等级 `full`，每个新会话自动生效。
@@ -91,6 +93,7 @@ dsh plugin --profile web add ./ponytail
 | `dsh/locale/en.json`、`dsh/locale/zh.json` | 插件在 DSH 插件管理器中显示的名称与说明 |
 | `tests/dsh.test.js` | 适配层测试：技能解析、等级切换、命令语法、默认值持久化、配置校验 |
 | `assets/logo-dark.png` | 复用上游 logo 作为插件图标（MIT） |
+| `docs/dsh-go-market.md`、`docs/dsh-go-market-entry.json`、`docs/dsh-go-market-local-scan.json` | DSH Go 市场上架条目、离线扫描报告与发布步骤 |
 
 ## 致意 / Acknowledgements
 
