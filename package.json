@@ -1,20 +1,20 @@
 {
-  "name": "@dietrichgebert/ponytail",
+  "name": "dsh-ponytail-kratos",
   "version": "5.4.0",
-  "description": "Lazy senior dev mode for AI agents. The best code is the code you never wrote.",
-  "keywords": ["opencode-plugin", "opencode", "ponytail", "pi-package", "pi", "skills", "qoder", "dsh", "dsh-plugin", "deepseek-harness"],
+  "description": "Ponytail lazy senior dev mode for DeepSeek Harness (DSH): minimal-change prompt rules, /ponytail levels, and the bundled review skills.",
+  "keywords": ["opencode-plugin", "opencode", "ponytail", "pi-package", "pi", "skills", "qoder", "dsh", "dsh-plugin", "dsh-bundle", "deepseek-harness"],
   "license": "MIT",
   "author": {
     "name": "Dietrich Gebert",
     "url": "https://github.com/DietrichGebert"
   },
-  "homepage": "https://github.com/DietrichGebert/ponytail",
+  "homepage": "https://github.com/KratosLee-6/dsh-ponytail",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DietrichGebert/ponytail.git"
+    "url": "git+https://github.com/KratosLee-6/dsh-ponytail.git"
   },
   "bugs": {
-    "url": "https://github.com/DietrichGebert/ponytail/issues"
+    "url": "https://github.com/KratosLee-6/dsh-ponytail/issues"
   },
   "main": "./.opencode/plugins/ponytail.mjs",
   "exports": {

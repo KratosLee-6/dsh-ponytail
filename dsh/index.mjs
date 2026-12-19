@@ -12,7 +12,7 @@
  * are reused unchanged so levels, filtering, and config precedence stay in step
  * with the original project. See README.md for attribution.
  *
- * @module @dietrichgebert/ponytail/dsh
+ * @module dsh-ponytail-kratos/dsh
  */
 
 import { createRequire } from 'node:module'

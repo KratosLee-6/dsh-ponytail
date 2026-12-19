@@ -3,4 +3,4 @@
 # reuses upstream hooks; no DSH packages are required as dependencies.
 - insert:
     - id: ponytail
-      name: '@dietrichgebert/ponytail/dsh'
+      name: 'dsh-ponytail-kratos/dsh'

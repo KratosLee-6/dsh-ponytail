@@ -1,7 +1,7 @@
 # Ponytail for DeepSeek Harness (DSH)
 
 > 上游项目：[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)（MIT，作者 Dietrich Gebert 与贡献者）。
-> 本仓库是它的 **DSH 适配 fork**，在保留上游全部内容的基础上，新增一个 DeepSeek Harness (DSH) 插件层。
+> 本仓库是它的 **DSH 适配版**（独立公开仓库；上游跟踪 fork 见 [KratosLee-6/ponytail](https://github.com/KratosLee-6/ponytail)），在保留上游全部内容的基础上，新增一个 DeepSeek Harness (DSH) 插件层。npm 包名：`dsh-ponytail-kratos`。
 > 上游原版 README 见 [README.upstream.md](README.upstream.md)。
 
 ## 项目介绍
@@ -40,14 +40,14 @@ Ponytail 让 AI 编程 Agent 像一位「最懒的资深开发」思考：**最�
 
 ### 方式一：DSH 插件界面
 
-1. 先克隆本仓库（或下载到本地）：`git clone https://github.com/KratosLee-6/ponytail.git`
+1. 先克隆本仓库（或下载到本地）：`git clone https://github.com/KratosLee-6/dsh-ponytail.git`
 2. 打开 DSH → **插件** → **+ 添加插件**，输入本地目录路径（如 `/path/to/ponytail`）或仓库地址安装。
 3. 重启 DSH（或按界面提示重新组合 profile），在插件列表中确认 `Ponytail` 已启用。
 
 ### 方式二：命令行
 
 ```bash
-git clone https://github.com/KratosLee-6/ponytail.git
+git clone https://github.com/KratosLee-6/dsh-ponytail.git
 dsh plugin --profile web add ./ponytail
 # 如果 pnpm 报 ERR_PNPM_ADDING_TO_ROOT，在命令末尾加 -w：
 # dsh plugin --profile web add ./ponytail -w
@@ -69,7 +69,7 @@ dsh plugin --profile web add ./ponytail
 
 ```yaml
 - id: ponytail
-  name: '@dietrichgebert/ponytail/dsh'
+  name: 'dsh-ponytail-kratos/dsh'
   config:
     defaultMode: full   # off | lite | full | ultra
 ```
